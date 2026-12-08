@@ -10,6 +10,12 @@ seeit is a Vue 3 application for finding movies and saving favorites. I built it
 
 The login is a client-side demonstration, not production authentication. Favorites and session data are stored locally in the browser.
 
+## Movie search
+
+![Seeit search screen with featured titles and demo-data indicator](docs/images/search-desktop.jpg)
+
+[View the mobile search layout](docs/images/search-mobile.jpg)
+
 ## Features
 
 - Search the OMDb catalogue by movie title
