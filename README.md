@@ -4,17 +4,17 @@ seeit is a Vue 3 application for finding movies and saving favorites. I built it
 
 [Live demo](https://seeit-moviebase-project.vercel.app)
 
-![Seeit desktop home screen with demo login](docs/images/seeit-desktop.jpg)
-
-[View the mobile layout](docs/images/seeit-mobile.jpg)
-
-The login is a client-side demonstration, not production authentication. Favorites and session data are stored locally in the browser.
-
-## Movie search
-
 ![Seeit search screen with featured titles and demo-data indicator](docs/images/search-desktop.jpg)
 
 [View the mobile search layout](docs/images/search-mobile.jpg)
+
+The login is a client-side demonstration, not production authentication. Favorites and session data are stored locally in the browser.
+
+## Welcome screen
+
+![Seeit desktop home screen with demo login](docs/images/seeit-desktop.jpg)
+
+[View the mobile welcome screen](docs/images/seeit-mobile.jpg)
 
 ## Features
 
@@ -42,6 +42,8 @@ The login is a client-side demonstration, not production authentication. Favorit
 - GSAP
 - SCSS
 - Vitest
+
+[Dependency review](docs/dependency-review.md)
 
 ## Project structure
 
