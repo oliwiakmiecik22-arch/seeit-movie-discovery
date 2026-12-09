@@ -124,6 +124,4 @@ npm run test
 
 Push the project to GitHub and import the repository into Vercel. Select Vite as the framework and add `VITE_OMDB_API_KEY` in the project environment variables. The included `vercel.json` handles direct access to Vue Router URLs.
 
-See [PROJECT_GUIDE.md](./PROJECT_GUIDE.md) for the full setup and submission process. The assignment mapping is available in [REQUIREMENTS_CHECKLIST.md](./REQUIREMENTS_CHECKLIST.md).
-
 Created by Oliwia Kmiecik.
