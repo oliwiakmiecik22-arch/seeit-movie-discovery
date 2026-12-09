@@ -2,6 +2,16 @@
 
 seeit is a Vue 3 application for finding movies and saving favorites. I built it for the MovieBase assignment as part of my Multimedia Design studies.
 
+## Screens
+
+Desktop and mobile views of the home page, followed by the desktop catalogue in demo mode:
+
+<img src="docs/images/seeit-desktop.webp" alt="seeit home page on desktop with the demo sign-in form" width="640"> <img src="docs/images/seeit-mobile.webp" alt="seeit home page on a mobile screen" width="190">
+
+![seeit desktop catalogue with featured titles](docs/images/seeit-catalogue.webp)
+
+These images were captured from the running application with its local demo collection.
+
 ## Features
 
 - Search the OMDb catalogue by movie title
