@@ -75,7 +75,7 @@ src/
 
 ## Local setup
 
-You need Node.js 20 or newer and a free OMDb API key.
+Use Node.js 20.19+ or 22.12+ and npm. The local demo collection works without an OMDb API key; a key is required for the full catalogue.
 
 1. Install the dependencies:
 
