@@ -2,6 +2,20 @@
 
 seeit is a Vue 3 application for finding movies and saving favorites. I built it for the MovieBase assignment as part of my Multimedia Design studies.
 
+[Live demo](https://seeit-moviebase-project.vercel.app)
+
+![Seeit search screen with featured titles and demo-data indicator](docs/images/search-desktop.jpg)
+
+[View the mobile search layout](docs/images/search-mobile.jpg)
+
+The login is a client-side demonstration, not production authentication. Favorites and session data are stored locally in the browser.
+
+## Welcome screen
+
+![Seeit desktop home screen with demo login](docs/images/seeit-desktop.jpg)
+
+[View the mobile welcome screen](docs/images/seeit-mobile.jpg)
+
 ## Features
 
 - Search the OMDb catalogue by movie title
@@ -28,6 +42,8 @@ seeit is a Vue 3 application for finding movies and saving favorites. I built it
 - GSAP
 - SCSS
 - Vitest
+
+[Dependency review](docs/dependency-review.md)
 
 ## Project structure
 
@@ -59,7 +75,7 @@ src/
 
 ## Local setup
 
-You need Node.js 20 or newer and a free OMDb API key.
+Use Node.js 20.19+ or 22.12+ and npm. The local demo collection works without an OMDb API key; a key is required for the full catalogue.
 
 1. Install the dependencies:
 
@@ -114,6 +130,5 @@ npm run test
 
 Push the project to GitHub and import the repository into Vercel. Select Vite as the framework and add `VITE_OMDB_API_KEY` in the project environment variables. The included `vercel.json` handles direct access to Vue Router URLs.
 
-See [PROJECT_GUIDE.md](./PROJECT_GUIDE.md) for the full setup and submission process. The assignment mapping is available in [REQUIREMENTS_CHECKLIST.md](./REQUIREMENTS_CHECKLIST.md).
 
 Created by Oliwia Kmiecik.
